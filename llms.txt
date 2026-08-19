@@ -1,0 +1,19 @@
+# go-ecommerce-sms-alerts-sms-notify-ecommerce-go-x
+
+> A single-binary Go service that sends order-stage SMS alerts and checks their delivery status.
+
+## What this repository proves
+
+User outcome: A tested order-event decision layer with deterministic retry identity and an observable send-to-status handoff.
+Use case: ecommerce-sms-alerts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: sms.send, sms.status
+Runnable entry points: `main.go`
+Verification sources: `order_alerts_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
